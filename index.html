@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hourlight</title>
+<style>
+:root { color-scheme: light dark; --bg: #fff; --fg: #1b2333; --muted: #5a6478; --accent: #2b5fb8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0f1a2e; --fg: #e6ebf5; --muted: #a3afc4; --accent: #8ab4ff; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 2.5rem 0 .25rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+section + section { border-top: 1px solid color-mix(in srgb, var(--muted) 35%, transparent); margin-top: 3rem; }
+p.date { color: var(--muted); margin-top: 0; }
+ul { padding-left: 1.25rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Hourlight</h1>
+<p>Wschody i zachody Słońca i Księżyca, zmierzch, złota i niebieska godzina. Aplikacja na Androida firmy Gen1d1.</p>
+<p lang="en">Sun and Moon rise and set times, twilight, golden and blue hour. An Android app by Gen1d1.</p>
+<ul>
+<li><a href="privacy/">Polityka prywatności</a> / <a href="privacy/#en">Privacy policy</a></li>
+</ul>
+</main>
+</body>
+</html>
